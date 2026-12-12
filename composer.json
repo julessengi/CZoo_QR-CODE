@@ -1,0 +1,10 @@
+{
+  "name": "cccz/czoo-qr",
+  "description": "Event and access management for Centre Culturel Congolais Le Zoo",
+  "type": "project",
+  "license": "proprietary",
+  "require": {"php": "^8.2", "ext-pdo": "*", "ext-pdo_mysql": "*"},
+  "autoload": {"psr-4": {"CZooQR\\\\": "app/"}},
+  "scripts": {"check": "php -l public/index.php"},
+  "config": {"sort-packages": true, "platform": {"php": "8.2.0"}}
+}
