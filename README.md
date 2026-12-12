@@ -1,23 +1,29 @@
-# CZoo QR — Event & Access Management
+# CZoo QR Ã¢â‚¬â€ Event & Access Management
 
-Plateforme du Centre Culturel Congolais « Le Zoo » (CCCZ) pour gérer événements, inscriptions, invitations, QR codes et contrôle d'accès.
+Plateforme du Centre Culturel Congolais Ã‚Â« Le Zoo Ã‚Â» (CCCZ) pour gÃƒÂ©rer ÃƒÂ©vÃƒÂ©nements, inscriptions, invitations, QR codes et contrÃƒÂ´le d'accÃƒÂ¨s.
 
 ## Socle technique
 - PHP 8.2+ / PDO / MySQL, compatible cPanel.
-- Interface responsive ; PWA ultérieure.
-- Docker réservé au développement local ; Node.js non requis en production.
-- n8n facultatif pour les notifications, sans rôle de base métier.
+- Interface responsive ; PWA ultÃƒÂ©rieure.
+- Docker rÃƒÂ©servÃƒÂ© au dÃƒÂ©veloppement local ; Node.js non requis en production.
+- n8n facultatif pour les notifications, sans rÃƒÂ´le de base mÃƒÂ©tier.
 
 ## Modules
-Événements et sessions ; participants et inscriptions ; billets QR ; contrôle d'accès ; communications ; statistiques ; extensions QR pour espaces, activités et ressources.
+Ãƒâ€°vÃƒÂ©nements et sessions ; participants et inscriptions ; billets QR ; contrÃƒÂ´le d'accÃƒÂ¨s ; communications ; statistiques ; extensions QR pour espaces, activitÃƒÂ©s et ressources.
 
 ## Structure
-`app/` logique applicative ; `config/` configuration non secrète ; `database/migrations/` migrations ; `docs/` documentation ; `public/` seul répertoire exposé ; `storage/` journaux non publics ; `tests/` tests.
+`app/` logique applicative ; `config/` configuration non secrÃƒÂ¨te ; `database/migrations/` migrations ; `docs/` documentation ; `public/` seul rÃƒÂ©pertoire exposÃƒÂ© ; `storage/` journaux non publics ; `tests/` tests.
 
-## Démarrage
-Copier `.env.example` vers `.env`, configurer une base locale et définir `public/` comme document root. Vérifier `/health`. Ne jamais committer de secrets ni de données réelles.
+## DÃƒÂ©marrage
+Copier `.env.example` vers `.env`, configurer une base locale et dÃƒÂ©finir `public/` comme document root. VÃƒÂ©rifier `/health`. Ne jamais committer de secrets ni de donnÃƒÂ©es rÃƒÂ©elles.
 
 ## Gouvernance
-Local puis staging avant production. QR sans données personnelles. Validation côté serveur, journalisation et prévention atomique des doubles scans. Migrations explicites, sauvegarde vérifiée et rollback avant déploiement.
+Local puis staging avant production. QR sans donnÃƒÂ©es personnelles. Validation cÃƒÂ´tÃƒÂ© serveur, journalisation et prÃƒÂ©vention atomique des doubles scans. Migrations explicites, sauvegarde vÃƒÂ©rifiÃƒÂ©e et rollback avant dÃƒÂ©ploiement.
 
-Phase 0 : socle initial. Aucune connexion à la base de production ni aucun déploiement.
+Phase 0 : socle initial. Aucune connexion ÃƒÂ  la base de production ni aucun dÃƒÂ©ploiement.
+## Documentation
+- [Architecture](docs/ARCHITECTURE.md)
+- [Functional specification](docs/FUNCTIONAL-SPEC.md)
+- [Data model](docs/DATA-MODEL.md)
+- [Security](docs/SECURITY.md)
+- [Roadmap](docs/ROADMAP.md)
